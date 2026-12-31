@@ -15,7 +15,7 @@
     "thelia/header-highlights-module": "^2.3.6",
     "thelia/recently-viewed-module": "^2.1",
     "thelia/wishlist-module": "^3.3",
-    "thelia/tnt-search-module": "^5.0",
+    "thelia/tnt-search-module": "^4.3.4 || ^5.0",
     "thelia/rewrite-url-module": "^3.0.9",
     "thelia/sitemap-module": "^3.0.2",
     "thelia/paypal-module": "^7.0",
